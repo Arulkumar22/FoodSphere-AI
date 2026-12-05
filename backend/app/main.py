@@ -8,6 +8,10 @@ from ml.recommendation.recommendation_service import recommend_restaurants
 
 from backend.app.services.restaurant_service import compare_restaurants
 
+from dl.sentiment.sentiment_service import analyze_sentiment
+
+
+
 app = FastAPI(
     title="FoodSphere AI",
     description="Food discovery and recommendation platform",
@@ -104,3 +108,10 @@ def get_recommendations(
         "total_recommendations": len(results),
         "recommendations": results
     }
+
+
+@app.get("/sentiment/analyze")
+def get_sentiment(feedback: str):
+    result = analyze_sentiment(feedback)
+
+    return result
