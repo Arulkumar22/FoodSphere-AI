@@ -4,6 +4,7 @@ from pathlib import Path
 import pandas as pd
 from fastapi import FastAPI
 
+from ml.recommendation.recommendation_service import recommend_restaurants  
 
 from backend.app.services.restaurant_service import compare_restaurants
 
@@ -83,4 +84,23 @@ def compare(
     return {
         "total_results": len(results),
         "comparison": results
+    }
+
+
+@app.get("/restaurants/recommend")
+def get_recommendations(
+    preferred_cuisine: str = "",
+    max_budget: int = 300,
+    top_n: int = 5
+):
+    results = recommend_restaurants(
+        restaurants_df,
+        preferred_cuisine,
+        max_budget,
+        top_n
+    )
+
+    return {
+        "total_recommendations": len(results),
+        "recommendations": results
     }
