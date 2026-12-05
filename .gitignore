@@ -11,8 +11,6 @@ env/
 # Environment variables and secrets
 .env
 .env.*
-
-# Keep the example environment file
 !.env.example
 
 # Jupyter Notebook
@@ -29,9 +27,17 @@ htmlcov/
 *.h5
 *.keras
 
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
 # Operating system files
 .DS_Store
 Thumbs.db
 
 # IDE settings
 .vscode/
+
+# Logs
+*.log

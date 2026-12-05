@@ -1,4 +1,3 @@
-
 def analyze_sentiment(feedback: str):
     positive_words = [
         "good", "great", "excellent", "delicious",
@@ -29,5 +28,7 @@ def analyze_sentiment(feedback: str):
 
     return {
         "feedback": feedback,
-        "sentiment": sentiment
+        "sentiment": sentiment,
+        "positive_count": positive_count,
+        "negative_count": negative_count
     }

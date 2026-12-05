@@ -38,13 +38,23 @@ def create_restaurant_agent():
     return agent
 
 
-def chat_with_restaurant_agent(user_message: str):
+
+def chat_with_restaurant_agent(
+    user_message: str,
+    chat_history: list[dict] | None = None
+):
     agent = create_restaurant_agent()
 
+    messages = chat_history or []
+
+    messages.append({
+        "role": "user",
+        "content": user_message
+    })
+
     response = agent.invoke({
-        "messages": [
-            {"role": "user", "content": user_message}
-        ]
+        "messages": messages
     })
 
     return response["messages"][-1].content
+
