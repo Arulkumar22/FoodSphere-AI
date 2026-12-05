@@ -4,6 +4,9 @@ from pathlib import Path
 import pandas as pd
 from fastapi import FastAPI
 
+
+from backend.app.services.restaurant_service import compare_restaurants
+
 app = FastAPI(
     title="FoodSphere AI",
     description="Food discovery and recommendation platform",
@@ -63,4 +66,21 @@ def get_restaurants(
         "restaurants": results.fillna("").to_dict(
             orient="records"
         )
+    }
+
+
+@app.get("/restaurants/compare")
+def compare(
+    names: str
+):
+    restaurant_names = names.split(",")
+
+    results = compare_restaurants(
+        restaurants_df,
+        restaurant_names
+    )
+
+    return {
+        "total_results": len(results),
+        "comparison": results
     }
