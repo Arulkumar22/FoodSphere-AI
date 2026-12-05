@@ -9,7 +9,7 @@ from ml.recommendation.recommendation_service import recommend_restaurants
 from backend.app.services.restaurant_service import compare_restaurants
 
 from dl.sentiment.sentiment_service import analyze_sentiment
-
+from ai.llm.llm_service import chat_with_restaurant_agent
 
 
 app = FastAPI(
@@ -115,3 +115,14 @@ def get_sentiment(feedback: str):
     result = analyze_sentiment(feedback)
 
     return result
+
+
+@app.get("/chat")
+def restaurant_chat(message: str):
+
+    response = chat_with_restaurant_agent(message)
+
+    return {
+        "user_message": message,
+        "ai_response": response
+    }
