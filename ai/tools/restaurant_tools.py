@@ -5,8 +5,11 @@ import pandas as pd
 from langchain_core.tools import tool
 
 
-DATA_PATH = Path(
-    r"E:\Resume_Project\FoodSphere-AI\data\processed\coimbatore_restaurants.csv"
+DATA_PATH = (
+    Path(__file__).resolve().parents[2]
+    / "data"
+    / "processed"
+    / "coimbatore_restaurants.csv"
 )
 
 restaurants_df = pd.read_csv(DATA_PATH)
