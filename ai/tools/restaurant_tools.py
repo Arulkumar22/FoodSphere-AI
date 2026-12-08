@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pandas as pd
 from langchain_core.tools import tool
-
+from backend.app.services.menu_service import search_menu_items
 
 DATA_PATH = (
     Path(__file__).resolve().parents[2]
@@ -14,37 +14,44 @@ DATA_PATH = (
 
 restaurants_df = pd.read_csv(DATA_PATH)
 
-# Same synthetic demo prices used by the FastAPI backend
-demo_prices = [100, 150, 200, 250, 300, 350, 400, 500]
-
-restaurants_df["demo_avg_price_inr"] = [
-    demo_prices[i % len(demo_prices)]
-    for i in range(len(restaurants_df))
-]
+print(restaurants_df["cuisine"].dropna().unique())
 
 
 @tool
-def search_restaurants(
-    cuisine: str = "",
-    max_budget: int = 500
-) -> list[dict]:
-    """Find restaurants by cuisine and maximum demo budget."""
+def search_restaurants(cuisine: str = "") -> list[dict]:
+    """Find restaurants by cuisine."""
 
     results = restaurants_df.copy()
 
     if cuisine:
+        # Normalize the user's search
+        search_term = cuisine.lower().replace("_", " ").replace("-", " ")
+
+        # Normalize cuisine values in the CSV
+        normalized_cuisine = (
+            results["cuisine"]
+            .fillna("")
+            .str.lower()
+            .str.replace(r"[_\-;/]", " ", regex=True)
+        )
+
         results = results[
-            results["cuisine"].str.contains(
-                cuisine,
-                case=False,
-                na=False
-            )
+            normalized_cuisine.str.contains(search_term, na=False)
         ]
 
-    results = results[
-        results["demo_avg_price_inr"] <= max_budget
-    ]
+    return results[["name", "cuisine"]].head(10).to_dict(orient="records")
 
-    return results[
-        ["name", "cuisine", "demo_avg_price_inr"]
-    ].head(10).to_dict(orient="records")
+@tool
+def search_food_menu(
+    query: str = "",
+    city: str = "coimbatore",
+    max_price: int = 500
+) -> list[dict]:
+    """Search individual food items by name, city, and maximum price."""
+
+    return search_menu_items(
+        query=query,
+        city=city,
+        max_price=max_price,
+        limit=10
+    )

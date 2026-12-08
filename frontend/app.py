@@ -114,13 +114,6 @@ preferred_cuisine = st.text_input(
     placeholder="Example: Indian"
 )
 
-max_budget = st.number_input(
-    "Maximum budget (₹)",
-    min_value=50,
-    max_value=5000,
-    value=300,
-    step=50
-)
 
 top_n = st.slider(
     "Number of recommendations",
@@ -135,7 +128,6 @@ if st.button("Get Recommendations"):
             f"{API_URL}/restaurants/recommend",
             params={
                 "preferred_cuisine": preferred_cuisine,
-                "max_budget": max_budget,
                 "top_n": top_n
             }
         )
@@ -238,3 +230,59 @@ if user_message:
 
     except requests.exceptions.RequestException as error:
         st.error(f"Could not connect to AI: {error}")
+
+
+st.header("Food Menu Search")
+
+menu_query = st.text_input(
+    "Enter food name",
+    placeholder="Example: Masala dosa"
+)
+
+menu_city = st.text_input(
+    "City",
+    value="coimbatore"
+)
+
+menu_max_price = st.number_input(
+    "Maximum budget (₹)",
+    min_value=1,
+    value=200
+)
+
+if st.button("Search Food"):
+    try:
+        response = requests.get(
+            f"{API_URL}/menu",
+            params={
+                "query": menu_query,
+                "city": menu_city,
+                "max_price": menu_max_price,
+                "limit": 20
+            },
+            timeout=30
+        )
+
+        response.raise_for_status()
+        menu_data = response.json()
+
+        st.write(
+            f"Found {menu_data['total_results']} food items"
+        )
+
+        for item in menu_data["menu_items"]:
+            st.subheader(item["name"])
+            st.write(f"Restaurant: {item['r_name']}")
+            st.write(f"Price: ₹{item['price']}")
+            st.write(f"Vegetarian: {'Yes' if item['veg'] else 'No'}")
+            st.write(f"Category: {item['section']}")
+            st.write(item.get("desc", ""))
+            st.divider()
+
+    except requests.RequestException as error:
+        st.error(f"Unable to search menu: {error}")
+
+st.caption(
+    "Menu data provided by "
+    "[IndiaRestros](https://indiarestros.com)"
+)

@@ -1,7 +1,11 @@
 
 from typing import TypedDict
 
-from ai.llm.llm_service import chat_with_restaurant_agent
+from ai.llm.llm_service import (
+    chat_with_restaurant_agent,
+    chat_with_restaurant_agent_structured
+)
+
 from dl.sentiment.sentiment_service import analyze_sentiment
 
 from langgraph.graph import StateGraph, START, END
@@ -11,6 +15,8 @@ class FoodState(TypedDict):
     user_message: str
     task_type: str
     result: str
+    confidence: float
+    tool_results: list[dict]
     chat_history: list[dict]
 
 
@@ -18,9 +24,15 @@ class FoodState(TypedDict):
 def classify_request(state: FoodState):
     message = state["user_message"].lower()
 
-    if any(word in message for word in [
-        "feedback", "review", "sentiment"
-    ]):
+    sentiment_keywords = [
+        "feedback", "review", "sentiment",
+        "delicious", "tasty", "terrible",
+        "excellent", "amazing", "worst",
+        "bad", "good", "poor", "hate",
+        "love", "rude", "bland", "experience"
+    ]
+
+    if any(word in message for word in sentiment_keywords):
         task_type = "sentiment"
     else:
         task_type = "restaurant"
@@ -36,15 +48,25 @@ def restaurant_node(state: FoodState):
     )
     return {"result": result}
 
+def structured_restaurant_node(state: FoodState):
+    response = chat_with_restaurant_agent_structured(
+        state["user_message"],
+        state["chat_history"]
+    )
+
+    return {
+        "result": response["answer"],
+        "tool_results": response["tool_results"]
+    }
 
 # Node 3: Sentiment analysis
 def sentiment_node(state: FoodState):
-    result = analyze_sentiment(
-        state["user_message"]
-    )
+    result = analyze_sentiment(state["user_message"])
 
-    return {"result": result["sentiment"]}
-
+    return {
+        "result": result["sentiment"],
+        "confidence": result["confidence"]
+    }
 
 
 
@@ -96,3 +118,56 @@ def run_food_agent(
     })
 
     return result["result"]
+
+structured_builder = StateGraph(FoodState)
+
+structured_builder.add_node(
+    "classifier",
+    classify_request
+)
+
+structured_builder.add_node(
+    "restaurant",
+    structured_restaurant_node
+)
+
+structured_builder.add_node(
+    "sentiment",
+    sentiment_node
+)
+
+structured_builder.add_edge(START, "classifier")
+
+structured_builder.add_conditional_edges(
+    "classifier",
+    route_request,
+    {
+        "restaurant": "restaurant",
+        "sentiment": "sentiment"
+    }
+)
+
+structured_builder.add_edge("restaurant", END)
+structured_builder.add_edge("sentiment", END)
+
+structured_food_graph = structured_builder.compile()
+
+
+def run_food_agent_structured(
+    user_message: str,
+    chat_history: list[dict] | None = None
+):
+    result = structured_food_graph.invoke({
+        "user_message": user_message,
+        "task_type": "",
+        "result": "",
+        "confidence": 0.0,
+        "tool_results": [],
+        "chat_history": list(chat_history or [])
+    })
+
+    return {
+        "answer": result["result"],
+        "confidence": result.get("confidence", 0.0),
+        "tool_results": result["tool_results"]
+    }

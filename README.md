@@ -2,7 +2,7 @@
 
 **An Intelligent Conversational Food Discovery and Recommendation Platform**
 
-FoodSphere AI is an AI-powered food discovery platform that helps users discover restaurants, explore food options, compare restaurants, and receive recommendations through a conversational AI interface.
+FoodSphere AI is an AI-powered food discovery platform that helps users discover restaurants, explore individual food items and their prices, compare restaurants, and receive cuisine-based recommendations through a conversational AI interface.
 
 The project combines Python-based services, local LLM integration, and AI workflows to demonstrate practical applications of Generative AI.
 
@@ -14,17 +14,18 @@ The goal is to combine Machine Learning, Deep Learning, and Generative AI to sol
 
 ### Implemented in the MVP
 
-1. **Conversational Food Discovery** – Find restaurants using natural-language queries through an AI-powered chat interface.
-2. **Budget-Based Discovery** – Filter restaurants based on cuisine and maximum budget.
-3. **Restaurant Comparison** – Compare restaurants using available attributes such as cuisine, demo price, and location.
-4. **Customer Feedback Analysis** – Classify customer reviews into positive, negative, and neutral sentiment using a keyword-based baseline.
-5. **Restaurant Recommendations** – Recommend restaurants based on cuisine preferences and budget using a rule-based baseline.
+1. **Conversational Food Discovery** – Find restaurants and food items using natural-language queries through an AI-powered chatbot.
+2. **Restaurant Discovery** – Search restaurants using available information such as restaurant names and cuisine.
+3. **Food Menu Search** – Search individual food items by name, city, and maximum budget, using menu data from IndiaRestros.
+4. **Restaurant Comparison** – Compare restaurants using available attributes such as cuisine and geographic location.
+5. **Customer Feedback Analysis** – Classify customer reviews into positive, negative, and neutral sentiment using a keyword-based baseline.
+6. **Restaurant Recommendations** – Recommend restaurants based on cuisine preferences using a rule-based baseline.
 
 ### Planned Features
 
-6. **Personalized Recommendations** – Develop ML-based recommendations using user preferences and interaction history.
-7. **Advanced Sentiment Analysis** – Implement a trained ML/DL sentiment classification model.
-8. **Cross-Platform Price Comparison** – Compare food prices and estimated order totals across supported delivery platforms using authorized data sources.
+7. **Personalized Recommendations** – Develop ML-based recommendations using user preferences and interaction history.
+8. **Advanced Sentiment Analysis** – Implement a trained ML/DL sentiment classification model.
+9. **Cross-Platform Price Comparison** – Compare food prices and estimated order totals across supported delivery platforms using authorized data sources.
 
 ## Technology Stack
 
@@ -36,36 +37,40 @@ The goal is to combine Machine Learning, Deep Learning, and Generative AI to sol
 - **AI Frameworks:** LangChain, LangGraph
 - **Backend:** FastAPI
 - **Frontend:** Streamlit
-- **Data Storage:** CSV files (current MVP)
+- **Restaurant Data:** OpenStreetMap
+- **Menu Data:** IndiaRestros API
+- **Current Data Storage:** CSV files
 - **Future Database:** PostgreSQL
 - **Version Control:** Git and GitHub
 
 ## Architecture
 
 ```text
-                 User
-                   |
-            Streamlit Frontend
-                   |
-             FastAPI Backend
-                   |
-             LangGraph Workflow
-                   |
-          Request Classification
-              /          \
-             /            \
-    Restaurant Agent    Sentiment Service
-          |                    |
-      LangChain             Keyword-Based
-      Restaurant Tool       Sentiment Analysis
-          |
-      Ollama LLM
-      (Llama 3.2)
-
-    Python Services
-          |
-    Restaurant Dataset
-        (CSV)
+                       User
+                         |
+                 Streamlit Frontend
+                         |
+                   FastAPI Backend
+                         |
+                 LangGraph Workflow
+                         |
+                Request Classification
+                   /           \
+                  /             \
+        Restaurant Agent    Sentiment Service
+               |                   |
+          LangChain             Keyword-Based
+          Agent Tools           Sentiment Analysis
+           /       \
+          /         \
+Search Restaurants  Search Food Menu
+       |                  |
+ OpenStreetMap       IndiaRestros API
+ Restaurant Data     Individual Dish Data
+          \             /
+           \           /
+              Ollama LLM
+              Llama 3.2
 ```
 
 ## Project Structure
@@ -83,6 +88,8 @@ FoodSphere-AI/
 │       ├── database/
 │       ├── schemas/
 │       ├── services/
+│       │   ├── restaurant_service.py
+│       │   └── menu_service.py
 │       └── main.py
 ├── ai/
 │   ├── llm/
@@ -109,19 +116,34 @@ FoodSphere-AI/
 └── requirements.txt
 ```
 
-## Data Source and Limitations
+## Data Sources and Limitations
+
+### Restaurant Dataset
 
 The initial restaurant dataset is collected from OpenStreetMap.
 
-Current MVP limitations:
+- Contains restaurant information such as names, cuisine, coordinates, and other available attributes.
+- Coverage depends on the available OpenStreetMap records.
+- OpenStreetMap data is subject to its Open Database Licence (ODbL).
 
-- Restaurant coverage depends on the available OpenStreetMap records.
-- Restaurant prices are synthetic demo values used for application testing, not actual restaurant prices.
-- Restaurant recommendations currently use cuisine and budget filtering rather than a trained ML model.
+### Food Menu Dataset
+
+Individual food-item prices are retrieved through the IndiaRestros API.
+
+- Supports food searches using dish names, cities, and maximum prices.
+- Returns individual menu items with restaurant names, prices, categories, and other available details.
+- Menu information is periodically refreshed by the provider and should not be considered guaranteed real-time pricing.
+- Listed prices may differ from final ordering costs, including taxes, delivery charges, and platform fees.
+
+### Current MVP Limitations
+
+- Restaurant-level average prices are not used because reliable restaurant-wide pricing is unavailable.
+- Restaurant recommendations currently use cuisine filtering, not a trained ML model.
+- Restaurant comparison uses available restaurant attributes rather than actual menu-price comparisons.
 - Sentiment analysis currently uses keyword matching rather than a trained ML/DL model.
 - Live delivery-platform prices and availability are not currently integrated.
 
-Live prices and availability will only be introduced through reliable, authorized data sources.
+Data usage and redistribution must follow the respective providers' terms and licences.
 
 ## Running the Project
 
@@ -175,9 +197,16 @@ streamlit run frontend/app.py
 
 ## Project Status
 
-**Initial MVP implemented and tested.**
+**MVP implemented and tested.**
 
-The current application supports restaurant discovery, restaurant comparison, basic recommendations, customer review sentiment analysis, and conversational AI interaction.
+The current application supports:
+
+- Restaurant discovery
+- Individual food-item search with menu prices
+- Restaurant comparison
+- Cuisine-based restaurant recommendations
+- Customer review sentiment analysis
+- Conversational AI interaction using LangChain and LangGraph
 
 Further development will focus on improving recommendation intelligence, sentiment classification, data management, and application reliability.
 
@@ -193,4 +222,3 @@ Further development will focus on improving recommendation intelligence, sentime
 ## Author
 
 **Arul Kumar**
-

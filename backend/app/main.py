@@ -2,27 +2,40 @@
 from pathlib import Path
 
 import pandas as pd
+import requests
 from fastapi import FastAPI, HTTPException, Query
 
-from ml.recommendation.recommendation_service import recommend_restaurants  
+
 
 from backend.app.services.restaurant_service import compare_restaurants
 
 from dl.sentiment.sentiment_service import analyze_sentiment
-from ai.llm.llm_service import chat_with_restaurant_agent
-from ai.agents.food_agent_graph import run_food_agent
+
+from ai.agents.food_agent_graph import run_food_agent_structured
+
 from pydantic import BaseModel,Field
-from ai.agents.food_agent_graph import run_food_agent
 from typing import Literal
 from fastapi import HTTPException
+from backend.app.services.menu_service import search_menu_items
+from backend.app.services.review_service import (
+    save_review,
+    get_reviews
+)
+from fastapi.middleware.cors import CORSMiddleware
+from ml.recommendation.restaurant_recommender import (
+    train_recommendation_model
+)
 
+from ml.recommendation.recommendation_service import (
+    recommend_restaurants
+)
 
 
 class ChatMessage(BaseModel):
     role: Literal["user", "assistant"]
     content: str = Field(
         min_length=1,
-        max_length=1000
+        max_length=10000
     )
 
 
@@ -35,10 +48,78 @@ class ChatRequest(BaseModel):
         default_factory=list
     )
 
+class ReviewRequest(BaseModel):
+    restaurant_name: str = Field(
+        min_length=1,
+        max_length=200
+    )
+    review_text: str = Field(
+        min_length=3,
+        max_length=2000
+    )
+
+
+
 app = FastAPI(
     title="FoodSphere AI",
     description="Food discovery and recommendation platform",
     version="1.0.0"
+)
+
+@app.post("/reviews")
+def submit_review(request: ReviewRequest):
+    try:
+        # Analyse the review
+        result = analyze_sentiment(request.review_text)
+
+        # Save the review and its sentiment
+        review_id = save_review(
+            restaurant_name=request.restaurant_name,
+            review_text=request.review_text,
+            sentiment=result["sentiment"],
+            confidence=result["confidence"]
+        )
+
+        return {
+            "message": "Review submitted successfully",
+            "review_id": review_id,
+            "restaurant_name": request.restaurant_name,
+            "sentiment": result["sentiment"],
+            "confidence": result["confidence"]
+        }
+
+    except Exception as error:
+        raise HTTPException(
+            status_code=500,
+            detail="Unable to save the review."
+        ) from error
+
+
+@app.get("/reviews")
+def fetch_reviews(
+    restaurant_name: str = Query(
+        min_length=1,
+        max_length=200
+    )
+):
+    reviews = get_reviews(restaurant_name)
+
+    return {
+        "restaurant_name": restaurant_name,
+        "total_reviews": len(reviews),
+        "reviews": reviews
+    }
+
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://127.0.0.1:5500",
+        "http://localhost:5500"
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 DATA_PATH = (
@@ -48,16 +129,12 @@ DATA_PATH = (
     / "coimbatore_restaurants.csv"
 )
 
-restaurants_df = pd.read_csv(DATA_PATH)
-
 # Synthetic prices for MVP testing (not actual restaurant prices)
-demo_prices = [100, 150, 200, 250, 300, 350, 400, 500]
+restaurants_df=pd.read_csv(DATA_PATH)
 
-restaurants_df["demo_avg_price_inr"] = [
-    demo_prices[i % len(demo_prices)]
-    for i in range(len(restaurants_df))
-]
-
+restaurants_df, similarity_matrix = train_recommendation_model(
+    restaurants_df
+)
 
 @app.get("/")
 def home():
@@ -71,7 +148,7 @@ def home():
 def get_restaurants(
     name: str | None = Query(default=None, min_length=1, max_length=100),
     cuisine: str | None = Query(default=None, min_length=1, max_length=50),
-    max_budget: int | None = Query(default=None, ge=1, le=10000)
+    
 ):
     results = restaurants_df.copy()
 
@@ -89,10 +166,6 @@ def get_restaurants(
             )
         ]
 
-    if max_budget is not None:
-        results = results[
-            results["demo_avg_price_inr"] <= max_budget
-        ]
 
     return {
         "total_results": len(results),
@@ -133,14 +206,10 @@ def compare(
 
 @app.get("/restaurants/recommend")
 def get_recommendations(
-    preferred_cuisine: str = Query(
-        default="",
-        max_length=50
-    ),
-    max_budget: int = Query(
-        default=300,
-        ge=1,
-        le=10000
+    restaurant_name: str = Query(
+        ...,
+        min_length=1,
+        max_length=100
     ),
     top_n: int = Query(
         default=5,
@@ -149,17 +218,17 @@ def get_recommendations(
     )
 ):
     results = recommend_restaurants(
-        restaurants_df,
-        preferred_cuisine,
-        max_budget,
-        top_n
+        restaurant_name=restaurant_name,
+        restaurants_df=restaurants_df,
+        similarity_matrix=similarity_matrix,
+        top_n=top_n
     )
 
     return {
+        "selected_restaurant": restaurant_name,
         "total_recommendations": len(results),
         "recommendations": results
     }
-
 
 @app.get("/sentiment/analyze")
 def get_sentiment(
@@ -176,7 +245,7 @@ def get_sentiment(
 @app.post("/chat")
 def restaurant_chat(request: ChatRequest):
     try:
-        response = run_food_agent(
+        response = run_food_agent_structured(
             user_message=request.message,
             chat_history=[
                 message.model_dump()
@@ -186,7 +255,9 @@ def restaurant_chat(request: ChatRequest):
 
         return {
             "user_message": request.message,
-            "ai_response": response
+            "ai_response": response["answer"],
+            "confidence": response.get("confidence"),
+            "tool_results": response["tool_results"]
         }
 
     except Exception as error:
@@ -194,3 +265,31 @@ def restaurant_chat(request: ChatRequest):
             status_code=500,
             detail="Something went wrong while processing your message."
         ) from error
+
+
+@app.get("/menu")
+def get_menu(
+    query: str = "",
+    city: str = "coimbatore",
+    max_price: int | None = None,
+    limit: int = 20
+):
+    try:
+        items = search_menu_items(
+            query=query,
+            city=city,
+            max_price=max_price,
+            limit=limit
+        )
+
+        return {
+            "total_results": len(items),
+            "menu_items": items
+        }
+
+    except requests.RequestException as error:
+        raise HTTPException(
+            status_code=502,
+            detail="Unable to retrieve menu data."
+        ) from error
+

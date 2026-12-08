@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodSphere AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>🍽️ FoodSphere AI</h2>
+
+            <button id="new-chat">+ New Chat</button>
+
+            <div class="sidebar-info">
+                <p>Your AI Food Assistant</p>
+                <p>Discover food. Explore restaurants.</p>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+
+            <header class="chat-header">
+                <h2>FoodSphere AI Assistant</h2>
+                <p>What would you like to eat today?</p>
+            </header>
+
+            <section id="chat-messages" class="chat-messages">
+                <div class="message assistant-message">
+                    Hello! 👋 Welcome to FoodSphere AI.
+
+                    I can help you discover restaurants, search food
+                    items, compare restaurants and explore customer reviews.
+
+                    What are you looking for today?
+                </div>
+            </section>
+
+            <!-- Message Input -->
+            <form id="chat-form" class="chat-input-area">
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Ask FoodSphere anything..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="send-button">
+                    Send
+                </button>
+            </form>
+
+            <footer>
+                FoodSphere AI · Powered by Llama 3.2
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,34 +1,30 @@
+
+from pathlib import Path
+import joblib
+
+# Locate the trained model
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+MODEL_PATH = (
+    PROJECT_ROOT
+    / "ml"
+    / "sentiment"
+    / "sentiment_model.joblib"
+)
+
+# Load the model once when the service is imported
+model = joblib.load(MODEL_PATH)
+
+
 def analyze_sentiment(feedback: str):
-    positive_words = [
-        "good", "great", "excellent", "delicious",
-        "tasty", "amazing", "love", "friendly"
-    ]
+    prediction = int(model.predict([feedback])[0])
 
-    negative_words = [
-        "bad", "poor", "terrible", "worst",
-        "bland", "cold", "slow", "hate"
-    ]
+    sentiment = "Positive" if prediction == 1 else "Negative"
 
-    text = feedback.lower()
-
-    positive_count = sum(
-        word in text for word in positive_words
-    )
-
-    negative_count = sum(
-        word in text for word in negative_words
-    )
-
-    if positive_count > negative_count:
-        sentiment = "Positive"
-    elif negative_count > positive_count:
-        sentiment = "Negative"
-    else:
-        sentiment = "Neutral"
+    probabilities = model.predict_proba([feedback])[0]
+    confidence = float(max(probabilities))
 
     return {
         "feedback": feedback,
         "sentiment": sentiment,
-        "positive_count": positive_count,
-        "negative_count": negative_count
+        "confidence": round(confidence, 4)
     }
