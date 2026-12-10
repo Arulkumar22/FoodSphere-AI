@@ -1,0 +1,4364 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-05T03:36:36Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/17929478",
+      "properties": {
+        "@id": "relation/17929478",
+        "amenity": "restaurant",
+        "branch": "SKP",
+        "building": "yes",
+        "cuisine": "regional;indian",
+        "name": "Haribhavanam",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.974925,
+          11.0084114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/89703483",
+      "properties": {
+        "@id": "way/89703483",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "regional",
+        "name": "Ruchi Restarunt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9785839,
+          11.0368243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/193064474",
+      "properties": {
+        "@id": "way/193064474",
+        "amenity": "restaurant",
+        "building": "residential",
+        "cuisine": "indian",
+        "name": "Ranjini mess",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0006646,
+          11.0819525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/193354103",
+      "properties": {
+        "@id": "way/193354103",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Canteen",
+        "operator": "Arul Jyoti hotel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.995759,
+          10.9997934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/193354107",
+      "properties": {
+        "@id": "way/193354107",
+        "amenity": "restaurant",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9951685,
+          10.9998926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/247177879",
+      "properties": {
+        "@id": "node/247177879",
+        "amenity": "restaurant",
+        "name": "SREC Canteen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9664263,
+          11.1017133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/282873365",
+      "properties": {
+        "@id": "node/282873365",
+        "addr:city": "coimbatore",
+        "addr:district": "coimbatore",
+        "addr:housenumber": "395",
+        "addr:postcode": "641044",
+        "addr:street": "Sarojini Naidu Road",
+        "amenity": "restaurant",
+        "cuisine": "south_indian",
+        "diet:vegetarian": "yes",
+        "name": "SRI AARVEE CANTEEN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9780253,
+          11.0234529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/292205864",
+      "properties": {
+        "@id": "node/292205864",
+        "addr:postcode": "641301",
+        "amenity": "restaurant",
+        "cuisine": "international",
+        "name": "Oasis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9397742,
+          11.2919243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/308453280",
+      "properties": {
+        "@id": "node/308453280",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9527949,
+          11.1714219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/308453382",
+      "properties": {
+        "@id": "node/308453382",
+        "addr:city": "Coimbatore",
+        "addr:postcode": "641044",
+        "addr:street": "Bharathiyar Road",
+        "amenity": "restaurant",
+        "brand": "Adyar Ananda Bhavan",
+        "brand:wikidata": "Q15178238",
+        "cuisine": "regional",
+        "diet:vegetarian": "only",
+        "name": "Adyar Ananda Bhavan",
+        "phone": "+91 422 252 1919",
+        "website": "https://aabsweets.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9711837,
+          11.0163701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/337516320",
+      "properties": {
+        "@id": "node/337516320",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Sri Angannan Briyani Hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9615688,
+          10.9977025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/380829760",
+      "properties": {
+        "@id": "way/380829760",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "MBA Canteen",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9022447,
+          10.9046257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/382610266",
+      "properties": {
+        "@id": "way/382610266",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Annapoorna Gowrishankar Hotels",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0009155,
+          10.9877774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/461695656",
+      "properties": {
+        "@id": "way/461695656",
+        "amenity": "restaurant",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.927793,
+          11.0355537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/546394562",
+      "properties": {
+        "@id": "way/546394562",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Main Canteen",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9036917,
+          10.9001514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/606814029",
+      "properties": {
+        "@id": "way/606814029",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Denmarrk Drive Inn",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9700266,
+          11.0053216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/640475141",
+      "properties": {
+        "@id": "way/640475141",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Moondraam Pirai Eatery",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7370953,
+          10.9759867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/678830619",
+      "properties": {
+        "@id": "way/678830619",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Sree Annapoorna",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0418375,
+          11.0406399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/729656812",
+      "properties": {
+        "@id": "node/729656812",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9846355,
+          11.0435205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/750000761",
+      "properties": {
+        "@id": "way/750000761",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "regional;indian",
+        "name": "College Cafeteria",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0279528,
+          11.1051023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/802370501",
+      "properties": {
+        "@id": "node/802370501",
+        "amenity": "restaurant",
+        "name": "Anandhas",
+        "name:ta": "ஆனந்தாஸ்"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9686043,
+          11.0171625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/802528003",
+      "properties": {
+        "@id": "node/802528003",
+        "amenity": "restaurant",
+        "cuisine": "north indian",
+        "name": "Delhi Sweet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.962482,
+          11.0121503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/832780614",
+      "properties": {
+        "@id": "node/832780614",
+        "amenity": "restaurant",
+        "name": "Venu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9618837,
+          11.0186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/832795022",
+      "properties": {
+        "@id": "node/832795022",
+        "addr:housename": "Subbu Mess Complex",
+        "addr:street": "Opp to Gandhi puram Town Bus Stand",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Subbu Mess",
+        "name:ta": "சுப்பு மெஸ்"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9681587,
+          11.016231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/973349422",
+      "properties": {
+        "@id": "way/973349422",
+        "addr:city": "Coimbatore",
+        "addr:postcode": "641019",
+        "addr:street": "Mettupalayam-Coimbatore Road",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "indian;chinese;coffee_shop;regional;ice_cream;south-indian",
+        "diet:lactose_free": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Cafe Udupi Ruchi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9604154,
+          11.1925146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1037067250",
+      "properties": {
+        "@id": "node/1037067250",
+        "amenity": "restaurant",
+        "name": "Anjappar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9713884,
+          11.016383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1037070457",
+      "properties": {
+        "@id": "node/1037070457",
+        "amenity": "restaurant",
+        "name": "Papu's Restarunt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.982219,
+          11.0405531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1039492978",
+      "properties": {
+        "@id": "node/1039492978",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Velu Restaruents"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9797003,
+          11.0390001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1039493005",
+      "properties": {
+        "@id": "node/1039493005",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "internet_access": "no",
+        "name": "Thai Unavagam",
+        "name:ta": "தாய் உணவகம்",
+        "opening_hours": "Tu-Su 08:00-15:00;Sa 08:00-12:00",
+        "smoking": "no",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9804676,
+          11.039397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1039493026",
+      "properties": {
+        "@id": "node/1039493026",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "KR Restarunt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9788671,
+          11.0375822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1039511760",
+      "properties": {
+        "@id": "node/1039511760",
+        "amenity": "restaurant",
+        "name": "KR Restarunt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9784073,
+          11.0360464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1039593554",
+      "properties": {
+        "@id": "node/1039593554",
+        "amenity": "restaurant",
+        "name": "Restaurent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9824576,
+          11.0418607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1039593704",
+      "properties": {
+        "@id": "node/1039593704",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Restaurent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9791006,
+          11.0375434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1039707376",
+      "properties": {
+        "@id": "node/1039707376",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Ganesh Mess"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9869724,
+          11.0139349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1039716907",
+      "properties": {
+        "@id": "node/1039716907",
+        "amenity": "restaurant",
+        "name": "Veg Hotel",
+        "operator": "Veg Hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9823012,
+          11.0409231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051328453",
+      "properties": {
+        "@id": "node/1051328453",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Swagat Restaurent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.931817,
+          10.8943606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1080744354",
+      "properties": {
+        "@id": "way/1080744354",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "IT Canteen",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8980684,
+          10.9049225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1135655955",
+      "properties": {
+        "@id": "way/1135655955",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "indian;chinese",
+        "diet:non-vegetarian": "yes",
+        "diet:vegetarian": "yes",
+        "layer": "-1",
+        "name": "Ocean Drive In Q Restaurant",
+        "name:ta": "ஓசன் ரெஸ்டாரண்ட்",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0858165,
+          11.0120886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1159615300",
+      "properties": {
+        "@id": "way/1159615300",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "regional;indian",
+        "diet:vegetarian": "yes",
+        "name": "RHR Drive-In",
+        "name:ta": "ஆர் ஹெச் ஆர் டிரைவ் இன்",
+        "source": "microsoft/BuildingFootprints",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0209868,
+          10.9990164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233306764",
+      "properties": {
+        "@id": "way/1233306764",
+        "addr:housenumber": "9",
+        "addr:postcode": "641026",
+        "addr:street": "Thillai Nagea",
+        "amenity": "restaurant",
+        "building": "yes",
+        "capacity": "50",
+        "cuisine": "regional",
+        "delivery": "yes",
+        "opening_hours": "24 hours",
+        "outdoor_seating": "no",
+        "smoking": "outside",
+        "source": "microsoft/BuildingFootprints",
+        "takeaway": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9367077,
+          10.9871597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1236277416",
+      "properties": {
+        "@id": "way/1236277416",
+        "addr:housenumber": "241",
+        "addr:postcode": "641035",
+        "addr:street": "Sathyamangalam Road",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Bells",
+        "source": "microsoft/BuildingFootprints",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0024063,
+          11.0736246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1239569785",
+      "properties": {
+        "@id": "way/1239569785",
+        "addr:street": "Maruthamalai Road",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Sree Krishna",
+        "source": "microsoft/BuildingFootprints",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9012486,
+          11.0280682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1240216226",
+      "properties": {
+        "@id": "way/1240216226",
+        "addr:city": "Coimbatore",
+        "addr:housenumber": "15",
+        "addr:postcode": "641011",
+        "addr:street": "RAJA ANNAMALAI ROAD",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "The Hut",
+        "opening_hours": "5 - 11 night",
+        "source": "microsoft/BuildingFootprints",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.946157,
+          11.0252526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1240216444",
+      "properties": {
+        "@id": "way/1240216444",
+        "addr:city": "Coimbatore",
+        "addr:district": "Coimbatore",
+        "addr:housenumber": "408",
+        "addr:postcode": "641038",
+        "addr:street": "Ramasamy St, Saibaba Colony",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "brand": "Biggies Burger",
+        "building": "yes",
+        "cuisine": "burger;american",
+        "diet:non-vegetarian": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Biggies Burger Saibaba Colony",
+        "opening_hours": "Mo-Su 10:30-11:30",
+        "outdoor_seating": "yes",
+        "payment:american_express": "yes",
+        "payment:cash": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:google_pay": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "payment:visa_debit": "yes",
+        "phone": "+91 93447 36066",
+        "source": "microsoft/BuildingFootprints;local knowledge;streetlevel imagery",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "website": "https://maps.app.goo.gl/MMxfUdYNvbvcaMhe6",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9443186,
+          11.0267191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1246140451",
+      "properties": {
+        "@id": "way/1246140451",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "indian",
+        "name": "Four Seasons",
+        "source": "microsoft/BuildingFootprints",
+        "takeaway": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0153318,
+          11.0956512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1246141100",
+      "properties": {
+        "@id": "way/1246141100",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "indian",
+        "name": "Four Seasons",
+        "source": "microsoft/BuildingFootprints",
+        "takeaway": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0152907,
+          11.0957648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1314013924",
+      "properties": {
+        "@id": "node/1314013924",
+        "addr:housename": "Nehru Stadium",
+        "addr:housenumber": "62",
+        "addr:postcode": "641018",
+        "addr:street": "Grey Town",
+        "amenity": "restaurant",
+        "cuisine": "ice_cream",
+        "name": "Boomerang Ice Creams"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9692491,
+          11.0057376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1314015797",
+      "properties": {
+        "@id": "node/1314015797",
+        "addr:housenumber": "1",
+        "addr:postcode": "641009",
+        "addr:street": "Mariamman Koil Street",
+        "amenity": "restaurant",
+        "cuisine": "ice_cream",
+        "name": "Bon Bon Ice Creams"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9679214,
+          11.0169245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1314032284",
+      "properties": {
+        "@id": "node/1314032284",
+        "addr:housename": "Arvind Towers",
+        "addr:housenumber": "700",
+        "addr:postcode": "641002",
+        "addr:street": "DB road",
+        "amenity": "restaurant",
+        "cuisine": "ice_cream",
+        "name": "Bon Bon Ice Creams"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9508118,
+          11.0068841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1425221954",
+      "properties": {
+        "@id": "node/1425221954",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "diet:vegetarian": "yes",
+        "name": "Sree Annapoorna"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9424098,
+          11.0255643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1434825346",
+      "properties": {
+        "@id": "way/1434825346",
+        "amenity": "restaurant",
+        "name": "Daffodil",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.035475,
+          11.033094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1464264311",
+      "properties": {
+        "@id": "node/1464264311",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "RHR Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9992745,
+          10.9974403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1464278695",
+      "properties": {
+        "@id": "node/1464278695",
+        "addr:street": "Mettupalayam Road",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "indoor_seating": "yes",
+        "name": "Annapoorna",
+        "outdoor_seating": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9534223,
+          11.0192445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1464278735",
+      "properties": {
+        "@id": "node/1464278735",
+        "amenity": "restaurant",
+        "name": "K R Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.951033,
+          11.0277881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1464278818",
+      "properties": {
+        "@id": "node/1464278818",
+        "amenity": "restaurant",
+        "name": "Achi mess"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9569345,
+          11.0189624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1464278852",
+      "properties": {
+        "@id": "node/1464278852",
+        "amenity": "restaurant",
+        "name": "All Seasons restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9445302,
+          11.0265689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1466781750",
+      "properties": {
+        "@id": "node/1466781750",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "Annapoorna Gowrishankar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9653103,
+          11.0164583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1466785157",
+      "properties": {
+        "@id": "node/1466785157",
+        "amenity": "restaurant",
+        "name": "Aryaas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9656697,
+          11.0172955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1466917416",
+      "properties": {
+        "@id": "node/1466917416",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "microbrewery": "yes",
+        "name": "Alapenos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9736427,
+          11.01649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1466917429",
+      "properties": {
+        "@id": "node/1466917429",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Lalitas (Veg)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9458891,
+          11.0521017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1466917433",
+      "properties": {
+        "@id": "node/1466917433",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Perl Ayyappas (Veg)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9469608,
+          11.0456549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1467928823",
+      "properties": {
+        "@id": "node/1467928823",
+        "addr:housename": "Rayappas",
+        "addr:housenumber": "1/367",
+        "addr:postcode": "641044",
+        "addr:street": "Bharathiyar road",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Rayappas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.971581,
+          11.0163173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1467928835",
+      "properties": {
+        "@id": "node/1467928835",
+        "addr:housenumber": "924",
+        "addr:postcode": "641045",
+        "addr:street": "Ramanathapuram",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "Aruljothi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9926261,
+          10.9973601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1467928836",
+      "properties": {
+        "@id": "node/1467928836",
+        "addr:housename": "Little Italy Restaurant",
+        "addr:housenumber": "1678",
+        "addr:postcode": "641045",
+        "addr:street": "Tax office bus stop",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "designation": "Italian/Mexican Cuisine",
+        "name": "Little Italy",
+        "website": "www.coimbatore.com/littleitaly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9879637,
+          10.9984087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1468078981",
+      "properties": {
+        "@id": "node/1468078981",
+        "addr:housename": "New Bus Stand",
+        "addr:street": "Mettupalayam Road",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Venu Briyani shop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9513408,
+          11.0303174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1468079082",
+      "properties": {
+        "@id": "node/1468079082",
+        "amenity": "restaurant",
+        "cuisine": "ice_cream",
+        "name": "Arun IceCream"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9504649,
+          11.0268622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1468079125",
+      "properties": {
+        "@id": "node/1468079125",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "Aaryas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9510067,
+          11.0266779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1468079470",
+      "properties": {
+        "@id": "node/1468079470",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "Aaryas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9064338,
+          11.0258302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1468324404",
+      "properties": {
+        "@id": "node/1468324404",
+        "amenity": "restaurant",
+        "cuisine": "international",
+        "name": "Leiden Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9895644,
+          11.016745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1468324413",
+      "properties": {
+        "@id": "node/1468324413",
+        "amenity": "restaurant",
+        "cuisine": "fish_and_chips",
+        "name": "Hot chips"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9961653,
+          10.9962112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1468324416",
+      "properties": {
+        "@id": "node/1468324416",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Hotel Arunachala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9901759,
+          11.0177033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1468324439",
+      "properties": {
+        "@id": "node/1468324439",
+        "amenity": "restaurant",
+        "cuisine": "ice_cream",
+        "name": "Bon Bon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9997836,
+          10.9974277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1469159811",
+      "properties": {
+        "@id": "node/1469159811",
+        "addr:housename": "Arun Hotel",
+        "addr:street": "Mettupalayam Road",
+        "amenity": "restaurant",
+        "name": "Arun Hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9440675,
+          11.1530108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1470399556",
+      "properties": {
+        "@id": "node/1470399556",
+        "amenity": "restaurant",
+        "name": "Annapoorna People's park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9712185,
+          11.0001255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1470802322",
+      "properties": {
+        "@id": "node/1470802322",
+        "addr:housename": "Hotel Seetha Ram Vilas",
+        "addr:postcode": "641301",
+        "addr:street": "Ooty Main Road",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "Hotel Seetha Ram Vilas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9336116,
+          11.3075067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1472199156",
+      "properties": {
+        "@id": "node/1472199156",
+        "addr:street": "Main Bus Stand, CBE",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "Annapoorna Gowrishankar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9674538,
+          11.0144639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1472216491",
+      "properties": {
+        "@id": "node/1472216491",
+        "amenity": "restaurant",
+        "name": "Peking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9501279,
+          11.0095746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1472237766",
+      "properties": {
+        "@id": "node/1472237766",
+        "amenity": "restaurant",
+        "name": "SUGAM HOTELS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9512534,
+          11.0077385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1472237767",
+      "properties": {
+        "@id": "node/1472237767",
+        "amenity": "restaurant",
+        "name": "ANANDHAS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9512706,
+          11.0085515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1472619294",
+      "properties": {
+        "@id": "node/1472619294",
+        "amenity": "restaurant",
+        "name": "ANNAPOORNA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9516839,
+          11.0069705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1472619299",
+      "properties": {
+        "@id": "node/1472619299",
+        "amenity": "restaurant",
+        "name": "AARYAS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9509109,
+          11.0058963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1472703564",
+      "properties": {
+        "@id": "node/1472703564",
+        "amenity": "restaurant",
+        "brand": "Pizza Hut",
+        "brand:wikidata": "Q191615",
+        "brand:wikipedia": "en:Pizza Hut",
+        "cuisine": "pizza",
+        "name": "Pizza Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.951383,
+          11.0033266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1472707376",
+      "properties": {
+        "@id": "node/1472707376",
+        "amenity": "restaurant",
+        "name": "THAT'S Y FOOD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9533949,
+          11.0105303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1472707387",
+      "properties": {
+        "@id": "node/1472707387",
+        "amenity": "restaurant",
+        "name": "COCKARACO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9544601,
+          11.0106881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1473821575",
+      "properties": {
+        "@id": "node/1473821575",
+        "amenity": "restaurant",
+        "name": "HOTEL CHERAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9496225,
+          11.010077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1473830539",
+      "properties": {
+        "@id": "node/1473830539",
+        "amenity": "restaurant",
+        "name": "RICH FOODS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9499121,
+          11.0149793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474349444",
+      "properties": {
+        "@id": "node/1474349444",
+        "amenity": "restaurant",
+        "name": "Four Seasons"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0023866,
+          11.0757923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474352272",
+      "properties": {
+        "@id": "node/1474352272",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "Guru Amudhas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0017777,
+          11.0738286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474359043",
+      "properties": {
+        "@id": "node/1474359043",
+        "addr:postcode": "641035",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Hotel Aryaas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0023034,
+          11.0686667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474451334",
+      "properties": {
+        "@id": "node/1474451334",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "RHR restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9680636,
+          10.9975037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474451365",
+      "properties": {
+        "@id": "node/1474451365",
+        "amenity": "restaurant",
+        "cuisine": "ice_cream",
+        "name": "Bon bon ice creams"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.968206,
+          10.9988726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474490978",
+      "properties": {
+        "@id": "node/1474490978",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Guru Hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9634175,
+          10.9941795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474490983",
+      "properties": {
+        "@id": "node/1474490983",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "Annapoorna"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.963401,
+          10.9938098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474518420",
+      "properties": {
+        "@id": "node/1474518420",
+        "amenity": "restaurant",
+        "cuisine": "chicken",
+        "name": "Valar Chicken"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0021341,
+          10.9966817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474518431",
+      "properties": {
+        "@id": "node/1474518431",
+        "amenity": "restaurant",
+        "cuisine": "international",
+        "name": "My Place Restaurant",
+        "name:en": "My Place Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9860827,
+          11.0116134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474518436",
+      "properties": {
+        "@id": "node/1474518436",
+        "amenity": "restaurant",
+        "diet:vegetarian": "only",
+        "name": "Anandhaas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9863269,
+          11.0123899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474737096",
+      "properties": {
+        "@id": "node/1474737096",
+        "amenity": "restaurant",
+        "name": "METRO PARK-INN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9635454,
+          10.9941611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1474818073",
+      "properties": {
+        "@id": "node/1474818073",
+        "amenity": "restaurant",
+        "name": "ANNAPOORNA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9575938,
+          10.9950414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1482888688",
+      "properties": {
+        "@id": "way/1482888688",
+        "amenity": "restaurant",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "smoking": "no",
+        "takeaway": "yes",
+        "toilets:access": "yes",
+        "toilets:wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9351185,
+          10.2588763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544399137",
+      "properties": {
+        "@id": "way/1544399137",
+        "amenity": "restaurant",
+        "name": "PSGiTech Canteen",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0926309,
+          11.0669426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1656551396",
+      "properties": {
+        "@id": "node/1656551396",
+        "amenity": "restaurant",
+        "name": "Raghu restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9837185,
+          11.0811781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1913578166",
+      "properties": {
+        "@id": "node/1913578166",
+        "amenity": "restaurant",
+        "name": "Full Moon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0024122,
+          11.0796853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2018189945",
+      "properties": {
+        "@id": "node/2018189945",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Mayfield Hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9850097,
+          10.9987746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2039627473",
+      "properties": {
+        "@id": "node/2039627473",
+        "amenity": "restaurant",
+        "name": "R.K. restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9953058,
+          11.1018704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2285218530",
+      "properties": {
+        "@id": "node/2285218530",
+        "addr:housenumber": "12 Mahalingapuram",
+        "addr:postcode": "642002",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "The Slaves",
+        "source": "theslaves.co.in",
+        "website": "theslaves.co.in"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0092111,
+          10.667635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2400043268",
+      "properties": {
+        "@id": "node/2400043268",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "Tuscanny Pizza"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9876999,
+          11.0463405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2446858928",
+      "properties": {
+        "@id": "node/2446858928",
+        "amenity": "restaurant",
+        "name": "Andhra Ruchulu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9859096,
+          11.0446103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2446858929",
+      "properties": {
+        "@id": "node/2446858929",
+        "amenity": "restaurant",
+        "name": "A. R. Bakes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9856735,
+          11.0443872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2465137262",
+      "properties": {
+        "@id": "node/2465137262",
+        "addr:city": "Coimbatore",
+        "addr:postcode": "641043",
+        "addr:street": "Mettupalayam Road",
+        "amenity": "restaurant",
+        "brand": "Adyar Ananda Bhavan",
+        "brand:wikidata": "Q15178238",
+        "cuisine": "regional",
+        "diet:vegetarian": "only",
+        "name": "Adyar Ananda Bhavan",
+        "phone": "+91 422 438 5007",
+        "shop": "confectionery",
+        "website": "https://aabsweets.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.951039,
+          11.0327016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3264641858",
+      "properties": {
+        "@id": "node/3264641858",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0099056,
+          11.269294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3302145144",
+      "properties": {
+        "@id": "node/3302145144",
+        "addr:postcode": "641042",
+        "addr:street": "perur road",
+        "amenity": "restaurant",
+        "cuisine": "South_Indian/Parotta",
+        "name": "Ooty's Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9377565,
+          10.9457911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3751332365",
+      "properties": {
+        "@id": "node/3751332365",
+        "addr:city": "Nanjegounden Pudur",
+        "addr:postcode": "642004",
+        "addr:street": "meenkarai road",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Amirtham Unavagam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9642115,
+          10.6416605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3751960098",
+      "properties": {
+        "@id": "node/3751960098",
+        "addr:city": "Athupollachi",
+        "amenity": "restaurant",
+        "cuisine": "international",
+        "name": "Ambara resort"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9192052,
+          10.636436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4132349765",
+      "properties": {
+        "@id": "node/4132349765",
+        "amenity": "restaurant",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "Hotel Zone",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9844573,
+          11.0113887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4134915318",
+      "properties": {
+        "@id": "node/4134915318",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Birds on Nest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9843716,
+          11.0089059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4203547489",
+      "properties": {
+        "@id": "node/4203547489",
+        "amenity": "restaurant",
+        "cuisine": "burger;sandwich",
+        "opening_hours": "Mo-Su 11:00-22:30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9995924,
+          11.022178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4280392628",
+      "properties": {
+        "@id": "node/4280392628",
+        "addr:postcode": "641035",
+        "addr:street": "CHIL-SEZ Road",
+        "amenity": "restaurant",
+        "name": "Punjabi Dhaba",
+        "opening_hours": "Mo-Su 10:00-22:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9951542,
+          11.101873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4327632289",
+      "properties": {
+        "@id": "node/4327632289",
+        "addr:street": "Thondamuthur Main road",
+        "amenity": "restaurant",
+        "name": "Parambaryam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8881942,
+          11.0229236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4356098790",
+      "properties": {
+        "@id": "node/4356098790",
+        "addr:street": "Arokiasamy Street",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Siruvani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9500524,
+          11.0061313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4379180089",
+      "properties": {
+        "@id": "node/4379180089",
+        "addr:street": "Avinashi Road",
+        "amenity": "restaurant",
+        "name:en": "Food Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0124106,
+          11.0246693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4436411991",
+      "properties": {
+        "@id": "node/4436411991",
+        "addr:postcode": "641029",
+        "addr:street": "Mettupalayam-Coimbatore Road",
+        "amenity": "restaurant",
+        "cuisine": "chicken;indian;american;curry;chinese",
+        "name:en": "Yummy Hut",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "phone": "+919943636553"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9448811,
+          11.0594336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4464469292",
+      "properties": {
+        "@id": "node/4464469292",
+        "amenity": "restaurant",
+        "name:en": "Gowrishankar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9192351,
+          10.8885433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4571630636",
+      "properties": {
+        "@id": "node/4571630636",
+        "addr:city": "coimbatore",
+        "addr:housenumber": "2",
+        "addr:postcode": "641026",
+        "addr:street": "Thillai Nagar",
+        "amenity": "restaurant",
+        "capacity": "50",
+        "cuisine": "regional",
+        "opening_hours": "24 hours",
+        "outdoor_seating": "yes",
+        "smoking": "no",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9367498,
+          10.9877076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4571630640",
+      "properties": {
+        "@id": "node/4571630640",
+        "addr:city": "Coimbatore",
+        "addr:postcode": "641026",
+        "addr:street": "Chokkampudur Road",
+        "amenity": "restaurant",
+        "capacity": "200",
+        "cuisine": "regional",
+        "delivery": "yes",
+        "name": "Hotel Anjanas",
+        "opening_hours": "24/7",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9269808,
+          10.9839599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4575507891",
+      "properties": {
+        "@id": "node/4575507891",
+        "amenity": "restaurant",
+        "name:en": "Jalpajan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9537158,
+          11.0138863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4583580500",
+      "properties": {
+        "@id": "node/4583580500",
+        "amenity": "restaurant",
+        "name:en": "Hang out",
+        "name:fr": "Hang out"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9397549,
+          11.0199244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4727144592",
+      "properties": {
+        "@id": "node/4727144592",
+        "amenity": "restaurant",
+        "name:en": "Dr. Grill"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9169139,
+          11.0213201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4799120032",
+      "properties": {
+        "@id": "node/4799120032",
+        "addr:city": "Coimbatore",
+        "addr:postcode": "641002",
+        "addr:street": "Sir Shanmugam Road",
+        "alt_name": "A2B",
+        "amenity": "restaurant",
+        "brand": "Adyar Ananda Bhavan",
+        "brand:wikidata": "Q15178238",
+        "brand:wikipedia": "en:Adyar Ananda Bhavan",
+        "cuisine": "regional",
+        "diet:vegetarian": "only",
+        "name": "Adyar Ananda Bhavan",
+        "operator": "Adyar Ananda Bhavan",
+        "phone": "+91 422 427 3399",
+        "shop": "confectionery",
+        "smoking": "no",
+        "website": "https://aabsweets.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9530353,
+          11.008565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4799154418",
+      "properties": {
+        "@id": "node/4799154418",
+        "addr:city": "Coimbatore",
+        "addr:postcode": "641002",
+        "addr:street": "Thadagam Road",
+        "alt_name": "A2B",
+        "amenity": "restaurant",
+        "brand": "Adyar Ananda Bhavan",
+        "brand:wikidata": "Q15178238",
+        "brand:wikipedia": "en:Adyar Ananda Bhavan",
+        "cuisine": "regional",
+        "diet:vegetarian": "only",
+        "name": "Adyar Ananda Bhavan",
+        "operator": "Adyar Ananda Bhavan",
+        "phone": "+91 422 436 9995",
+        "shop": "confectionery",
+        "smoking": "no",
+        "website": "https://aabsweets.com",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9433364,
+          11.0119442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4799176116",
+      "properties": {
+        "@id": "node/4799176116",
+        "addr:city": "Coimbatore",
+        "addr:postcode": "641018",
+        "addr:street": "Dr Nanjappa Road",
+        "alt_name": "A2B",
+        "amenity": "restaurant",
+        "brand": "Adyar Ananda Bhavan",
+        "brand:wikidata": "Q15178238",
+        "brand:wikipedia": "en:Adyar Ananda Bhavan",
+        "cuisine": "regional",
+        "diet:vegetarian": "only",
+        "name": "Adyar Ananda Bhavan",
+        "operator": "Adyar Ananda Bhavan",
+        "phone": "+91 422 223 1230",
+        "shop": "confectionery",
+        "smoking": "no",
+        "website": "https://aabsweets.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.967546,
+          11.0149522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4878934419",
+      "properties": {
+        "@id": "node/4878934419",
+        "amenity": "restaurant",
+        "name": "Kounder biriyani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7922408,
+          10.955254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4878935585",
+      "properties": {
+        "@id": "node/4878935585",
+        "amenity": "restaurant",
+        "name": "Madhushalini chettinad vunavagam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7919885,
+          10.9555785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5124620322",
+      "properties": {
+        "@id": "node/5124620322",
+        "amenity": "restaurant",
+        "name:en": "Junior Kuppana"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9886353,
+          11.0465331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5210459101",
+      "properties": {
+        "@id": "node/5210459101",
+        "amenity": "restaurant",
+        "name": "Hotel Usthad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9457973,
+          11.0058755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5338403644",
+      "properties": {
+        "@id": "node/5338403644",
+        "amenity": "restaurant",
+        "name": "Hotel Sri Surya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.996724,
+          10.9970139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5516412621",
+      "properties": {
+        "@id": "node/5516412621",
+        "amenity": "restaurant",
+        "name:en": "Richie's Chicken Sampoorna"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9027098,
+          11.0250024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5544898821",
+      "properties": {
+        "@id": "node/5544898821",
+        "addr:street": "Maruthamalai Road",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "diet:vegetarian": "yes",
+        "name": "Shree Anandhaas",
+        "name:en": "Shree Anandhaas",
+        "name:ta": "ஸ்ரீ ஆனந்தாஸ்"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.901068,
+          11.0285643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5585525916",
+      "properties": {
+        "@id": "node/5585525916",
+        "amenity": "restaurant",
+        "branch": "Coimbatore",
+        "brand": "The Cascade",
+        "website": "https://www.cascaderestaurant.in/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.995132,
+          11.0211893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5643927428",
+      "properties": {
+        "@id": "node/5643927428",
+        "amenity": "restaurant",
+        "name": "Hema's Kitchen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9991115,
+          10.9901417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5874714141",
+      "properties": {
+        "@id": "node/5874714141",
+        "alt_name": "Geeta Cafe",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "delivery": "no",
+        "name": "Geetha Cafe",
+        "operator": "Geetha Hotels",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9691084,
+          10.9982256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6027054277",
+      "properties": {
+        "@id": "node/6027054277",
+        "amenity": "restaurant",
+        "name": "Peppervine Eatery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.735724,
+          10.9785527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6033560337",
+      "properties": {
+        "@id": "node/6033560337",
+        "amenity": "restaurant",
+        "name": "Moondraam Pirai Eatery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7370934,
+          10.9759949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6241349503",
+      "properties": {
+        "@id": "node/6241349503",
+        "addr:city": "Coimbatore",
+        "addr:country": "IN",
+        "addr:district": "Coimbatore",
+        "addr:housename": "Sri Saravana Complex",
+        "addr:postcode": "641034",
+        "addr:state": "Tamilnadu",
+        "addr:street": "Coimbatore-Mettupalayam Road",
+        "addr:suburb": "Thudiyalur",
+        "amenity": "restaurant",
+        "level": "0",
+        "name": "Shree Alampata Hotel",
+        "name:ta": "ஸ்ரீ அலம்பதா ஹோட்டல்",
+        "opening_hours": "07:00-22:00",
+        "parking": "surface",
+        "reservation": "no",
+        "source": "survey",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "toilets:access": "private",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9411244,
+          11.07749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6380374396",
+      "properties": {
+        "@id": "node/6380374396",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "indoor_seating": "yes",
+        "name": "Haryana Dhaba",
+        "outdoor_seating": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0784461,
+          11.046157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6404096353",
+      "properties": {
+        "@id": "node/6404096353",
+        "amenity": "restaurant",
+        "cuisine": "chicken;indian",
+        "level": "0",
+        "name": "Ravuthar biriyani hotel",
+        "opening_hours": "Mo-Su 11:00-22:00",
+        "takeaway": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9426889,
+          11.0802601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6404096354",
+      "properties": {
+        "@id": "node/6404096354",
+        "amenity": "restaurant",
+        "cuisine": "chicken;indian",
+        "level": "0",
+        "name": "subanna biriyani",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9432463,
+          11.0806218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6404096356",
+      "properties": {
+        "@id": "node/6404096356",
+        "amenity": "restaurant",
+        "level": "0",
+        "name": "lakshmi catering service",
+        "takeaway": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.943308,
+          11.0803714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6483712486",
+      "properties": {
+        "@id": "node/6483712486",
+        "addr:street": "Vilankuruchi Road",
+        "amenity": "restaurant",
+        "cuisine": "arab",
+        "name:en": "Alam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0153197,
+          11.0368301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6593958821",
+      "properties": {
+        "@id": "node/6593958821",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "drive_in": "yes",
+        "level": "0",
+        "name": "sri prarthanas restaurant",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9624811,
+          11.1962323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6841142686",
+      "properties": {
+        "@id": "node/6841142686",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name:en": "Aryaas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8867232,
+          10.8705292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7011976787",
+      "properties": {
+        "@id": "node/7011976787",
+        "addr:postcode": "641029",
+        "addr:street": "Coimbatore-Mettupalayam Road",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name:en": "Junior Kuppanna",
+        "opening_hours": "Mo-Su 11:30-23:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9450173,
+          11.0583657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7011997685",
+      "properties": {
+        "@id": "node/7011997685",
+        "addr:postcode": "641029",
+        "addr:street": "Coimbatore-Mettupalayam Road",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name:en": "Sri Surya",
+        "opening_hours": "Mo-Su 11:30-22:45",
+        "phone": "8300467204"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9458078,
+          11.0529533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7111734385",
+      "properties": {
+        "@id": "node/7111734385",
+        "amenity": "restaurant",
+        "name:en": "Annavilaas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9499427,
+          11.0100388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7178295474",
+      "properties": {
+        "@id": "node/7178295474",
+        "amenity": "restaurant",
+        "level": "0",
+        "name": "Kanna biriyani center",
+        "name:ta": "கண்ணா பிரியாணி சென்டர்",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.941479,
+          11.0790403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7178295475",
+      "properties": {
+        "@id": "node/7178295475",
+        "addr:city": "coimbatore",
+        "addr:district": "coimbatore",
+        "addr:place": "thudiyalur",
+        "addr:postcode": "641034",
+        "addr:state": "tamilnadu",
+        "addr:street": "Mettupalayam Road",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "level": "0",
+        "name": "mani hotel",
+        "reservation": "no",
+        "takeaway": "yes",
+        "toilets": "no",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9414212,
+          11.0791604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7242496985",
+      "properties": {
+        "@id": "node/7242496985",
+        "addr:postcode": "641301",
+        "addr:street": "Ooty-Coonoor Road",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "diet:vegetarian": "only",
+        "name:en": "Hotel Karuna Pure Veg",
+        "phone": "+91 99430 27040"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9371385,
+          11.303542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7538259278",
+      "properties": {
+        "@id": "node/7538259278",
+        "amenity": "restaurant",
+        "name": "Star Hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.749236,
+          11.1156878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7967908785",
+      "properties": {
+        "@id": "node/7967908785",
+        "amenity": "restaurant",
+        "name:en": "Mayura"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9724337,
+          10.4888441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8228225717",
+      "properties": {
+        "@id": "node/8228225717",
+        "amenity": "restaurant",
+        "name:en": "Junior Kuppanna"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9879702,
+          11.0139271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8305277317",
+      "properties": {
+        "@id": "node/8305277317",
+        "addr:street": "Kalapatti road",
+        "amenity": "restaurant",
+        "name:en": "CTK Restaurant & Bakes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0379491,
+          11.0440415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8463550817",
+      "properties": {
+        "@id": "node/8463550817",
+        "amenity": "restaurant",
+        "name:en": "Yari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9403248,
+          11.0210455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9492125078",
+      "properties": {
+        "@id": "node/9492125078",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "TN-43",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9563425,
+          11.2497519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10581968305",
+      "properties": {
+        "@id": "node/10581968305",
+        "addr:state": "TN",
+        "addr:street": "Coimbatore - Anaikatti Road",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "indoor_seating": "yes",
+        "internet_access": "no",
+        "level": "0",
+        "name": "Amudha Surabhi",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9347383,
+          11.0255799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10761040385",
+      "properties": {
+        "@id": "node/10761040385",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "brand": "Dindigul Thalappakatti Restaurant",
+        "brand:wikidata": "Q16312263",
+        "cuisine": "south_indian",
+        "delivery": "yes",
+        "indoor_seating": "yes",
+        "name": "Dindigul Thalappakatti Restaurant",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0866323,
+          11.0615229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10973565489",
+      "properties": {
+        "@id": "node/10973565489",
+        "amenity": "restaurant",
+        "name": "Sri Subbu Aradhana Mess",
+        "name:ta": "ஸ்ரீ சுப்பு ஆராதனா மெஸ்"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0848215,
+          11.0120071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11044431349",
+      "properties": {
+        "@id": "node/11044431349",
+        "addr:city": "கோயம்புத்தூர்",
+        "addr:district": "Coimbatore",
+        "addr:housenumber": "26 A",
+        "addr:postcode": "641004",
+        "addr:street": "Murugan nagar, HUDCO colony",
+        "amenity": "restaurant",
+        "cuisine": "indian;chinese",
+        "name": "Sri Aaditya Restaurants",
+        "opening_hours": "Mo-Su 07:00-22:00",
+        "phone": "8903217432"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0034867,
+          11.0342893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11162443574",
+      "properties": {
+        "@id": "node/11162443574",
+        "air_conditioning": "no",
+        "amenity": "restaurant",
+        "diet:vegan": "no",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Kovai Durbar",
+        "outdoor_seating": "no",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0387704,
+          11.0529945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11289747123",
+      "properties": {
+        "@id": "node/11289747123",
+        "amenity": "restaurant",
+        "name": "Kovai Gate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0661808,
+          11.00112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11289770525",
+      "properties": {
+        "@id": "node/11289770525",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0781206,
+          11.0433998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11289789693",
+      "properties": {
+        "@id": "node/11289789693",
+        "amenity": "restaurant",
+        "name": "Magizh Garden Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0608574,
+          10.995214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11289789694",
+      "properties": {
+        "@id": "node/11289789694",
+        "amenity": "restaurant",
+        "name": "Sri Divya Bakes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1398745,
+          11.0917541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11289797103",
+      "properties": {
+        "@id": "node/11289797103",
+        "amenity": "restaurant",
+        "check_date": "2025-02-07",
+        "name": "MDS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0588204,
+          10.993535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11289797104",
+      "properties": {
+        "@id": "node/11289797104",
+        "amenity": "restaurant",
+        "indoor_seating": "yes",
+        "name": "MDS Bakes",
+        "outdoor_seating": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.067235,
+          11.0020155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11289809103",
+      "properties": {
+        "@id": "node/11289809103",
+        "amenity": "restaurant",
+        "name": "Joji Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0628899,
+          10.9976871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11289809193",
+      "properties": {
+        "@id": "node/11289809193",
+        "amenity": "restaurant",
+        "name": "MDS Bakes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0846726,
+          11.0567194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11652427332",
+      "properties": {
+        "@id": "node/11652427332",
+        "amenity": "restaurant",
+        "name": "SBI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9898637,
+          10.9620399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11918217016",
+      "properties": {
+        "@id": "node/11918217016",
+        "addr:floor": "G",
+        "amenity": "restaurant",
+        "check_date": "2024-05-19",
+        "level": "0",
+        "name": "Bay Grill Restaurant and Cafe",
+        "name:en": "Bay Grill Restaurant and Cafe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9862353,
+          10.9183046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12006461703",
+      "properties": {
+        "@id": "node/12006461703",
+        "addr:city": "Coimbatore",
+        "addr:district": "Coimbatore",
+        "addr:street": "Palakkad Main Road, Kuniyamuthur",
+        "amenity": "restaurant",
+        "name": "Nahdi Mandi Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9557975,
+          10.9661811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12106243160",
+      "properties": {
+        "@id": "node/12106243160",
+        "addr:floor": "G",
+        "amenity": "restaurant",
+        "check_date": "2024-08-12",
+        "cuisine": "indian;regional",
+        "diet:vegetarian": "yes",
+        "level": "0",
+        "name": "Shree Aanandhas Hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0406274,
+          11.0400865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12106272978",
+      "properties": {
+        "@id": "node/12106272978",
+        "addr:floor": "G",
+        "amenity": "restaurant",
+        "check_date": "2024-08-12",
+        "cuisine": "indian;chinese;regional",
+        "diet:non-vegetarian": "yes",
+        "diet:vegetarian": "yes",
+        "level": "0",
+        "name": "Haribhavanam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0465305,
+          11.0436933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12122692330",
+      "properties": {
+        "@id": "node/12122692330",
+        "amenity": "restaurant",
+        "name": "KVK Bakes & Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0778414,
+          11.0457521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12173490547",
+      "properties": {
+        "@id": "node/12173490547",
+        "amenity": "restaurant",
+        "name": "guna mess"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.034791,
+          11.1354308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12201833314",
+      "properties": {
+        "@id": "node/12201833314",
+        "amenity": "restaurant",
+        "name": "Amma Mess"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0031253,
+          11.0693219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12243207728",
+      "properties": {
+        "@id": "node/12243207728",
+        "amenity": "restaurant",
+        "check_date": "2024-10-04",
+        "cuisine": "regional",
+        "diet:halal": "yes",
+        "name": "Green Hills Restaurant",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9565101,
+          10.3279064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12327071344",
+      "properties": {
+        "@id": "node/12327071344",
+        "amenity": "restaurant",
+        "name": "Al-Reem Mandi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9537278,
+          10.9506359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12491938785",
+      "properties": {
+        "@id": "node/12491938785",
+        "amenity": "restaurant",
+        "changing_table": "no",
+        "check_date": "2025-01-11",
+        "cuisine": "indian",
+        "delivery": "yes",
+        "diet:vegetarian": "yes",
+        "highchair": "no",
+        "internet_access": "no",
+        "microbrewery": "no",
+        "name": "Shree Anandhaas",
+        "outdoor_seating": "no",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "smoking": "no",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9877003,
+          11.0106514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12491938786",
+      "properties": {
+        "@id": "node/12491938786",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "bar": "no",
+        "changing_table": "no",
+        "check_date": "2025-01-11",
+        "cuisine": "indian",
+        "delivery": "yes",
+        "diet:non-vegetarian": "yes",
+        "diet:vegetarian": "yes",
+        "highchair": "no",
+        "internet_access": "no",
+        "microbrewery": "no",
+        "name": "Hari Bhavanam",
+        "outdoor_seating": "no",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "reservation": "yes",
+        "smoking": "no",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.995882,
+          11.0224126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12564279589",
+      "properties": {
+        "@id": "node/12564279589",
+        "addr:city": "Coimbatore",
+        "addr:district": "Coimbatore",
+        "addr:street": "Aparna Bus Stop, Kuniyamuthur",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "check_date": "2026-06-12",
+        "cuisine": "indian",
+        "delivery": "yes",
+        "name": "Annapoorna - Kuniyamuthur",
+        "website": "https://www.sreeannapoorna.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9540742,
+          10.9560206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12564660371",
+      "properties": {
+        "@id": "node/12564660371",
+        "amenity": "restaurant",
+        "check_date": "2025-02-07",
+        "name": "Saravana Bhavan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9866804,
+          10.9179855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12564660373",
+      "properties": {
+        "@id": "node/12564660373",
+        "amenity": "restaurant",
+        "check_date": "2025-02-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.968588,
+          10.8994673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12584956824",
+      "properties": {
+        "@id": "node/12584956824",
+        "addr:city": "Coimbatore",
+        "addr:district": "COIMBATORE",
+        "addr:housenumber": "750",
+        "addr:postcode": "641035",
+        "addr:street": "Indira Nagar, Civil Aerodrome Post",
+        "amenity": "restaurant",
+        "cuisine": "pizza;coffee_shop;burger;chinese;italian;sandwich;chicken;mexican;ice_cream;donut;tea;dessert;pancake;pasta;pastry;cake;waffle;lebanese",
+        "diet:chicken": "yes",
+        "diet:halal": "yes",
+        "diet:non-vegetarian": "yes",
+        "diet:vegetarian": "yes",
+        "name": "The Chocolate Room - Avinashi Road",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "phone": "+916383953224"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.042106,
+          11.0437352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12704595389",
+      "properties": {
+        "@id": "node/12704595389",
+        "amenity": "restaurant",
+        "name": "Balle Balle",
+        "name:ta": "பல்லே பல்லே"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9441555,
+          11.0229528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12909221919",
+      "properties": {
+        "@id": "node/12909221919",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "diet:non-vegetarian": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Sri Devaki Hotels"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9994232,
+          10.5483472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13318751869",
+      "properties": {
+        "@id": "node/13318751869",
+        "amenity": "restaurant",
+        "cuisine": "coffee_shop;regional;indian;ice_cream;tea;juice",
+        "diet:vegetarian": "yes",
+        "name": "Ramana Coffee House"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0314587,
+          11.0985247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13629409907",
+      "properties": {
+        "@id": "node/13629409907",
+        "amenity": "restaurant",
+        "brand": "Pizza Hut",
+        "brand:wikidata": "Q191615",
+        "cuisine": "pizza",
+        "name": "Pizza Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9429928,
+          11.0688212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13666270323",
+      "properties": {
+        "@id": "node/13666270323",
+        "amenity": "restaurant",
+        "name": "காலித்ஸ் பிரியாணி",
+        "name:en": "Khalids multi cuisine restaurant",
+        "name:ta": "காலித்ஸ் பிரியாணி",
+        "opening_hours": "Mo-Su,PH 11:00-23:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9900608,
+          11.0816177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13814839341",
+      "properties": {
+        "@id": "node/13814839341",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "indian",
+        "diet:halal": "yes",
+        "name": "Dindugal Thalapakatty Biriyani",
+        "name:en": "Dindugal Thalapakatty Biriyani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9731125,
+          10.9555839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13951331760",
+      "properties": {
+        "@id": "node/13951331760",
+        "amenity": "restaurant",
+        "name": "அன்னபூர்ணா - கணபதி",
+        "name:en": "Annapoorna - Ganapathy",
+        "name:ta": "அன்னபூர்ணா - கணபதி",
+        "opening_hours": "Mo-Su 06:00-22:30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9880282,
+          11.0463355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14038453497",
+      "properties": {
+        "@id": "node/14038453497",
+        "amenity": "restaurant",
+        "cuisine": "chicken;chinese;indian",
+        "level": "0",
+        "name": "COCKRACO",
+        "opening_hours": "Mo-Su 11:30-23:00",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9467739,
+          11.0462352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14048289234",
+      "properties": {
+        "@id": "node/14048289234",
+        "amenity": "restaurant",
+        "name": "Canteen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0926214,
+          11.0668951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14074882819",
+      "properties": {
+        "@id": "node/14074882819",
+        "addr:district": "coimbatore",
+        "addr:place": "Karamadai",
+        "addr:street": "Mettupalayam-Coimbatore Road",
+        "amenity": "restaurant",
+        "cuisine": "chicken;chinese;indian",
+        "level": "0",
+        "opening_hours": "Mo-Su 12:00-23:00",
+        "outdoor_seating": "yes",
+        "payment:cash": "yes",
+        "payment:google_pay": "yes",
+        "payment:upi": "yes",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9596761,
+          11.2267215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14112486789",
+      "properties": {
+        "@id": "node/14112486789",
+        "amenity": "restaurant",
+        "check_date": "2026-08-22",
+        "name": "Social Kitchen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9558132,
+          10.9687977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14301530096",
+      "properties": {
+        "@id": "node/14301530096",
+        "amenity": "restaurant",
+        "name": "Urban Bar-b-que"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.027296,
+          11.0304318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14303913676",
+      "properties": {
+        "@id": "node/14303913676",
+        "amenity": "restaurant",
+        "name": "Raj Saravana"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8597417,
+          10.9729344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14303949693",
+      "properties": {
+        "@id": "node/14303949693",
+        "amenity": "restaurant",
+        "name": "Dewg Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0180407,
+          11.0261445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14307195481",
+      "properties": {
+        "@id": "node/14307195481",
+        "amenity": "restaurant",
+        "name": "Rani's Hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9398319,
+          11.2955063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14307195499",
+      "properties": {
+        "@id": "node/14307195499",
+        "amenity": "restaurant",
+        "name": "Kings Park Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0329695,
+          11.0879404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14307195520",
+      "properties": {
+        "@id": "node/14307195520",
+        "amenity": "restaurant",
+        "name": "Venue Biriyani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9156436,
+          11.3224096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14307195562",
+      "properties": {
+        "@id": "node/14307195562",
+        "amenity": "restaurant",
+        "name": "Royal Sree Aryaas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9568104,
+          11.2484275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14307195579",
+      "properties": {
+        "@id": "node/14307195579",
+        "amenity": "restaurant",
+        "name": "Sri Diamond Bakes & Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0326109,
+          11.0888913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14307195800",
+      "properties": {
+        "@id": "node/14307195800",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0326729,
+          11.0884678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14307195871",
+      "properties": {
+        "@id": "node/14307195871",
+        "amenity": "restaurant",
+        "name": "Dawood Boriyani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9371863,
+          11.303515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315900888",
+      "properties": {
+        "@id": "node/14315900888",
+        "amenity": "restaurant",
+        "name": "Aanandaas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0885338,
+          11.06233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315900898",
+      "properties": {
+        "@id": "node/14315900898",
+        "amenity": "restaurant",
+        "level": "0",
+        "name": "Barfly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0392812,
+          11.0308024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904030",
+      "properties": {
+        "@id": "node/14315904030",
+        "amenity": "restaurant",
+        "name": "ARS Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0479121,
+          11.0448206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904076",
+      "properties": {
+        "@id": "node/14315904076",
+        "amenity": "restaurant",
+        "name": "Saratha's"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0583569,
+          11.050261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904121",
+      "properties": {
+        "@id": "node/14315904121",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9044667,
+          11.3291423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904162",
+      "properties": {
+        "@id": "node/14315904162",
+        "amenity": "restaurant",
+        "name": "Vandhanam Cafe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9610538,
+          11.2884892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904267",
+      "properties": {
+        "@id": "node/14315904267",
+        "amenity": "restaurant",
+        "name": "Old Mirchi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0493247,
+          11.0455091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904379",
+      "properties": {
+        "@id": "node/14315904379",
+        "amenity": "restaurant",
+        "name": "Hotel New Aryaas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9128758,
+          11.3234153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904388",
+      "properties": {
+        "@id": "node/14315904388",
+        "amenity": "restaurant",
+        "name": "Sri Divya Bakes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0588697,
+          11.0507683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904431",
+      "properties": {
+        "@id": "node/14315904431",
+        "amenity": "restaurant",
+        "name": "Sun N Moon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1007081,
+          11.068896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904450",
+      "properties": {
+        "@id": "node/14315904450",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0735518,
+          11.2407352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904485",
+      "properties": {
+        "@id": "node/14315904485",
+        "amenity": "restaurant",
+        "name": "Fish 4 Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9862414,
+          11.2743694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904511",
+      "properties": {
+        "@id": "node/14315904511",
+        "amenity": "restaurant",
+        "name": "Thendrai Family Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0867062,
+          11.2351908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904524",
+      "properties": {
+        "@id": "node/14315904524",
+        "amenity": "restaurant",
+        "name": "Apoorvaa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0639372,
+          11.2443941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904623",
+      "properties": {
+        "@id": "node/14315904623",
+        "amenity": "restaurant",
+        "name": "Hotel Jayam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1175992,
+          11.2302033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904637",
+      "properties": {
+        "@id": "node/14315904637",
+        "amenity": "restaurant",
+        "name": "Are Saravan Bhavan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1732022,
+          11.1054071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904670",
+      "properties": {
+        "@id": "node/14315904670",
+        "amenity": "restaurant",
+        "name": "Chillout Garden Cafe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9576885,
+          11.290407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904686",
+      "properties": {
+        "@id": "node/14315904686",
+        "amenity": "restaurant",
+        "name": "Arunai"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1639489,
+          11.1014372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904701",
+      "properties": {
+        "@id": "node/14315904701",
+        "amenity": "restaurant",
+        "name": "RG Bakes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1613102,
+          11.1003402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904706",
+      "properties": {
+        "@id": "node/14315904706",
+        "amenity": "restaurant",
+        "name": "Hotel Kannappa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0480701,
+          11.0449034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904718",
+      "properties": {
+        "@id": "node/14315904718",
+        "amenity": "restaurant",
+        "level": "1",
+        "name": "Black Berry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0390792,
+          11.0308019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904737",
+      "properties": {
+        "@id": "node/14315904737",
+        "amenity": "restaurant",
+        "name": "Kadambhavanam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9124464,
+          11.3236288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315904751",
+      "properties": {
+        "@id": "node/14315904751",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1839266,
+          11.1169395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14322521683",
+      "properties": {
+        "@id": "node/14322521683",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "cuisine": "indian",
+        "level": "0",
+        "name": "amutha surabhi",
+        "opening_hours": "06:30-22:30",
+        "takeaway": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.046508,
+          10.6581512
+        ]
+      }
+    }
+  ]
+}
